@@ -3,7 +3,7 @@
 新しいAIツールを探す前に、まず「AIとの約束」を1枚作りませんか。
 貼るだけなら3分です。ChatGPT・Claude・Geminiなど、どのAIでも使えます。
 
-動画：YouTubeで公開したら、ここにリンクを足します（チャンネル：デイブ / davetanaka）
+動画：[【2026年冬版】57才が本当に使っているAIツールBEST10](https://youtu.be/MQ9eoOrBE3I)（チャンネル：デイブ / davetanaka）
 
 ## なぜ、ツールより先に「約束」なのか
 
